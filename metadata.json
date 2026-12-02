@@ -1,0 +1,6 @@
+{
+  "name": "NileCart Electronics",
+  "description": "Responsive Egyptian electronics marketplace with Supabase backend, real-time order notifications, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

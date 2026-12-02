@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F8FAFC"/>
+  <ellipse cx="200" cy="336" rx="108" ry="14" fill="#0F172A" fill-opacity="0.07"/>
+  <rect x="46" y="78" width="308" height="186" rx="10" fill="#0F172A"/><rect x="54" y="86" width="292" height="170" rx="4" fill="#1E293B"/><polygon points="200,118 256,216 144,216" fill="#F7C948" fill-opacity="0.24" stroke="#F7C948" stroke-width="3"/><rect x="190" y="264" width="20" height="34" fill="#334155"/><path d="M140 298 L200 286 L260 298 Z" fill="#1E293B"/>
+</svg>
